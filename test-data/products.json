@@ -1,0 +1,28 @@
+{
+  "searchTerms": [
+    { "query": "MacBook", "expectedMinResults": 1, "description": "Popular product" },
+    { "query": "iPhone",  "expectedMinResults": 1, "description": "Mobile product" },
+    { "query": "xyznotaproduct999", "expectedMinResults": 0, "description": "No results query" }
+  ],
+  "cartItems": [
+    {
+      "name": "MacBook",
+      "quantity": 1,
+      "description": "Standard cart add"
+    },
+    {
+      "name": "iPhone",
+      "quantity": 2,
+      "description": "Multiple quantity"
+    }
+  ],
+  "formValidation": {
+    "requiredFields": ["firstname", "lastname", "email", "telephone", "address_1", "city", "postcode", "country_id", "zone_id"],
+    "emailFormats": [
+      { "email": "valid@example.com", "valid": true },
+      { "email": "notanemail",        "valid": false },
+      { "email": "@nodomain.com",     "valid": false },
+      { "email": "missing@.com",      "valid": false }
+    ]
+  }
+}

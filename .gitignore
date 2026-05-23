@@ -1,0 +1,9 @@
+node_modules/
+dist/
+reports/html/
+reports/test-results/
+reports/screenshots/
+*.log
+.env
+.env.local
+.DS_Store

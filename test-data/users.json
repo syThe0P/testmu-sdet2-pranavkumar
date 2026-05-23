@@ -1,0 +1,55 @@
+{
+  "validUsers": [
+    {
+      "id": "user-001",
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "role": "standard",
+      "description": "Standard valid user"
+    },
+    {
+      "id": "user-002",
+      "username": "problem_user",
+      "password": "secret_sauce",
+      "role": "problem",
+      "description": "Problem user — images broken, used for edge case tests"
+    }
+  ],
+  "invalidUsers": [
+    {
+      "id": "invalid-001",
+      "username": "locked_out_user",
+      "password": "secret_sauce",
+      "expectedError": "Sorry, this user has been locked out",
+      "description": "Locked out user"
+    },
+    {
+      "id": "invalid-002",
+      "username": "wrong_user",
+      "password": "wrong_pass",
+      "expectedError": "Username and password do not match",
+      "description": "Non-existent credentials"
+    },
+    {
+      "id": "invalid-003",
+      "username": "",
+      "password": "",
+      "expectedError": "Username is required",
+      "description": "Empty credentials"
+    },
+    {
+      "id": "invalid-004",
+      "username": "standard_user",
+      "password": "",
+      "expectedError": "Password is required",
+      "description": "Missing password only"
+    }
+  ],
+  "apiUsers": [
+    {
+      "email": "eve.holt@reqres.in",
+      "password": "pistol",
+      "description": "Valid reqres registration/login user"
+    }
+  ]
+}
